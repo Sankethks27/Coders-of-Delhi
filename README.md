@@ -197,3 +197,16 @@ Project repository: [Coders-of-Delhi](https://github.com/Sankethks27/Coders-of-D
 ---
 
 *Built to explore how everyday Python data structures can power social-network recommendations.*
+
+## 📧 **Contact**
+
+**Sanketh Ks**  
+- GitHub: [@Sankethks27](https://github.com/Sankethks27)
+- LinkedIn: [Sanketh Ks](https://www.linkedin.com/in/sanketh-ks-181962273/)
+- Email: sankethks27@gmail.com
+
+---
+
+⭐ **If you find this portfolio helpful or inspiring, please give it a star!** ⭐
+
+---
